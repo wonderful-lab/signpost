@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:19:53+00:00",
+ "generatedAt": "2026-11-30T15:06:52+00:00",
  "events": [
   {
    "title": "Busy",
@@ -24,49 +24,49 @@
   }
  ],
  "weather": {
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-29T15:46:44+00:00",
-  "tempC": 6.8,
-  "weatherCode": 0,
-  "highC": 16.5,
-  "lowC": 6.8,
+  "date": "2026-12-01",
+  "fetchedAt": "2026-11-30T15:06:51+00:00",
+  "tempC": 14.8,
+  "weatherCode": 1,
+  "highC": 19.4,
+  "lowC": 11.9,
   "days": [
    {
-    "date": "2026-11-30",
-    "weatherCode": 1,
-    "highC": 16.5,
-    "lowC": 6.8
-   },
-   {
     "date": "2026-12-01",
-    "weatherCode": 2,
+    "weatherCode": 1,
     "highC": 19.4,
-    "lowC": 12.8
+    "lowC": 11.9
    },
    {
     "date": "2026-12-02",
-    "weatherCode": 3,
-    "highC": 18.1,
-    "lowC": 9.1
+    "weatherCode": 2,
+    "highC": 19.4,
+    "lowC": 10.7
    },
    {
     "date": "2026-12-03",
     "weatherCode": 80,
     "highC": 18.2,
-    "lowC": 9.4
+    "lowC": 11.6
    },
    {
     "date": "2026-12-04",
-    "weatherCode": 51,
-    "highC": 13,
-    "lowC": 7.1
+    "weatherCode": 53,
+    "highC": 13.3,
+    "lowC": 8
+   },
+   {
+    "date": "2026-12-05",
+    "weatherCode": 3,
+    "highC": 19.2,
+    "lowC": 9.3
    }
   ]
  },
  "comment": {
-  "date": "2026-11-30",
-  "text": "本日は穏やかな晴れの一日です。寒暖差がありますので、羽織るものがあると安心かもしれませんね。",
+  "date": "2026-12-01",
+  "text": "本日は穏やかな晴れ模様です。寒暖差がありますので、羽織るものがあると安心ですね。",
   "model": "gemini-3.1-flash-lite",
-  "generatedAt": "2026-11-29T15:46:45+00:00"
+  "generatedAt": "2026-11-30T15:06:52+00:00"
  }
 }
