@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:25:46+00:00",
+ "generatedAt": "2026-12-04T15:09:42+00:00",
  "events": [
   {
    "title": "Busy",
@@ -24,42 +24,42 @@
   }
  ],
  "weather": {
-  "date": "2026-12-04",
-  "fetchedAt": "2026-12-03T15:29:47+00:00",
-  "tempC": 11.6,
-  "weatherCode": 2,
-  "highC": 14,
-  "lowC": 8.3,
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-04T15:09:42+00:00",
+  "tempC": 13,
+  "weatherCode": 1,
+  "highC": 17.7,
+  "lowC": 13,
   "days": [
    {
-    "date": "2026-12-04",
-    "weatherCode": 2,
-    "highC": 14,
-    "lowC": 8.3
-   },
-   {
     "date": "2026-12-05",
-    "weatherCode": 51,
-    "highC": 17.9,
-    "lowC": 12.1
+    "weatherCode": 63,
+    "highC": 17.7,
+    "lowC": 13
    },
    {
     "date": "2026-12-06",
-    "weatherCode": 81,
-    "highC": 20.5,
-    "lowC": 14.5
+    "weatherCode": 65,
+    "highC": 19.1,
+    "lowC": 16.5
    },
    {
     "date": "2026-12-07",
     "weatherCode": 81,
-    "highC": 15.9,
-    "lowC": 13.8
+    "highC": 17.2,
+    "lowC": 13.6
    },
    {
     "date": "2026-12-08",
+    "weatherCode": 81,
+    "highC": 15.4,
+    "lowC": 13.3
+   },
+   {
+    "date": "2026-12-09",
     "weatherCode": 53,
-    "highC": 14.3,
-    "lowC": 12.9
+    "highC": 13.3,
+    "lowC": 11.7
    }
   ]
  },
