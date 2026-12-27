@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:25:31+00:00",
+ "generatedAt": "2026-12-27T19:37:35+00:00",
  "events": [
   {
    "title": "Busy",
@@ -59,49 +59,49 @@
   }
  ],
  "weather": {
-  "date": "2026-12-27",
-  "fetchedAt": "2026-12-26T20:46:12+00:00",
-  "tempC": 0.8,
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-27T19:37:35+00:00",
+  "tempC": 4.3,
   "weatherCode": 2,
-  "highC": 3,
-  "lowC": 0.4,
+  "highC": 8.8,
+  "lowC": 1.5,
   "days": [
    {
-    "date": "2026-12-27",
-    "weatherCode": 51,
-    "highC": 3,
-    "lowC": 0.4
-   },
-   {
     "date": "2026-12-28",
-    "weatherCode": 61,
-    "highC": 9.1,
-    "lowC": 1.7
+    "weatherCode": 55,
+    "highC": 8.8,
+    "lowC": 1.5
    },
    {
     "date": "2026-12-29",
-    "weatherCode": 51,
-    "highC": 8.7,
-    "lowC": 6.3
+    "weatherCode": 53,
+    "highC": 8.6,
+    "lowC": 6.1
    },
    {
     "date": "2026-12-30",
     "weatherCode": 3,
-    "highC": 8.7,
-    "lowC": 2.8
+    "highC": 8.9,
+    "lowC": 4
    },
    {
     "date": "2026-12-31",
     "weatherCode": 81,
-    "highC": 12.9,
-    "lowC": 1.5
+    "highC": 10.4,
+    "lowC": 2.4
+   },
+   {
+    "date": "2027-01-01",
+    "weatherCode": 85,
+    "highC": 10.1,
+    "lowC": 2.2
    }
   ]
  },
  "comment": {
-  "date": "2026-12-27",
-  "text": "本日は冷え込みそうです。暖かくして、穏やかな一日をお過ごしください。",
+  "date": "2026-12-28",
+  "text": "本日は曇り空で冷え込みそうです。暖かくして、穏やかな一日をお過ごしください。",
   "model": "gemini-3.1-flash-lite",
-  "generatedAt": "2026-12-26T20:46:12+00:00"
+  "generatedAt": "2026-12-27T19:37:35+00:00"
  }
 }
